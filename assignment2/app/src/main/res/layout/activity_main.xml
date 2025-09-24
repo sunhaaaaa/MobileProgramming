@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        >
+        <TextView
+            android:id="@+id/Name"
+            android:layout_width="wrap_content"
+            android:text="이름 : 황선하"
+            android:textSize="24sp"
+            android:textColor="@android:color/holo_blue_dark"
+            android:paddingBottom="50px"/>
+
+        <TextView
+            android:id="@+id/StudentId"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="학번 : 2023218131" />
+
+        <TextView
+            android:id="@+id/Phone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="전화번호 : 010-4536-1631" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
