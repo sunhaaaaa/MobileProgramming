@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <Button
+        android:id="@+id/startDateBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="시작 날짜 선택" />
+    <Button
+        android:id="@+id/endDateBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="종료 날짜 선택"
+        android:layout_marginTop="16dp" />
+    <TextView
+        android:id="@+id/resultText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="두 날짜 사이의 일수:"
+        android:textSize="18sp"
+        android:layout_marginTop="24dp" />
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:id="@+id/changeActivity"
+        android:text="화면전환"
+        />
+
+</LinearLayout>
